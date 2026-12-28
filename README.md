@@ -1,5 +1,10 @@
 # SPRUT-BTS
-
+<p align="center">
+<img src="Images/Main-front.jpg" width="400" alt="Main">
+</p>
+<p align="center">
+<img src="Images/Satellite.jpg" width="400" alt="Satellite">
+</p>
 <details>
 <summary><b>🇬🇧 English</b></summary>
 
