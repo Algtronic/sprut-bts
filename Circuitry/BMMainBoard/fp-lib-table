@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LUATOS_ESP32C3-CORE-SMT") (type "KiCad") (uri "${KIPRJMOD}/LUATOS_ESP32C3-CORE-SMT.pretty") (options "") (descr ""))
+)
